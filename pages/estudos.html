@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudos | Vitória Oliveira</title>
+<meta name="description" content="Portfólio de stack e aprendizado de Vitória Oliveira, desenvolvedora back-end júnior.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">Vitória Oliveira</a>
+<nav aria-label="Principal"><a href="../index.html#stack">Stack</a><a href="../index.html#projetos">Projetos</a><a href="../index.html#aprendizado">Aprendizado</a><a href="../index.html#experiencia">Experiência</a><a href="../pages/como-foi-feito.html">Como foi feito</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><section><h1>APIs, TypeScript e Docker</h1>
+<p class="lead">Este repositório reúne meus estudos práticos de back-end e está privado enquanto passo por uma refatoração. Abaixo está o resumo do que pratiquei e aprendi em cada etapa.</p>
+<div class="chips" style="margin-bottom:12px">
+<span class="chip"><b style="background:#5F6B33">ND</b>Node.js + Express</span>
+<span class="chip"><b style="background:#3178C6">TS</b>TypeScript</span>
+<span class="chip"><b style="background:#8A5A3B">DK</b>Docker</span>
+</div></section>
+<section><h2>APIs REST com Express</h2><p>Construí três APIs em sequência, cada uma um pouco mais completa que a anterior: tarefas, mangás e carros.</p><ul><li>CRUD completo e a diferença prática entre <code>PUT</code> (substitui o recurso inteiro) e <code>PATCH</code> (atualiza só parte dele).</li><li>Validação de campos recebidos e retorno de status codes que fazem sentido para cada cenário, como <code>201</code>, <code>400</code> e <code>404</code>.</li><li>Busca e filtragem de registros por parâmetro de rota.</li></ul></section>
+<section><h2>TypeScript (Módulos 1 e 2)</h2><ul><li>Tipagem explícita de variáveis, parâmetros, objetos, arrays e do retorno das funções.</li><li>Por que evitar o tipo <code>any</code> e deixar o compilador ajudar a pegar erros antes da execução.</li><li>Substituir <code>for</code> aninhado por <code>find</code> e <code>includes</code>, e contador manual por <code>some</code>, deixando o código mais direto e legível.</li><li>Formatação de códigos de produto com <code>padStart(3, '0')</code>.</li></ul></section>
+<section><h2>O que ainda está em construção</h2><ul><li><strong>Classes e <code>constructor</code>:</strong> seguindo com exercícios para fixar a sintaxe e o uso na prática.</li><li><strong>Docker:</strong> já separei os conceitos de imagem, container e ambiente com minhas próprias anotações, e o próximo passo é praticar Docker Compose.</li><li><strong>Refatoração:</strong> reorganizando os projetos antigos para deixá-los prontos para voltar a público no GitHub.</li></ul></section></div>
+</main>
+<footer>
+<svg class="flower" aria-hidden="true" viewBox="0 0 11 16" width="44" height="64" shape-rendering="crispEdges"><g fill="#E0A21B"><rect x="4" y="0" width="3" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="3"/><rect x="8" y="2" width="1" height="3"/><rect x="3" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="4" y="6" width="3" height="1"/></g><rect x="3" y="2" width="5" height="3" fill="#6B3F26"/><g fill="#5F6B33"><rect x="5" y="7" width="1" height="9"/><rect x="3" y="10" width="2" height="1"/><rect x="6" y="12" width="2" height="1"/></g></svg>
+<div class="wrap"><span>© 2026 Vitória Oliveira</span><a href="https://www.linkedin.com/in/vitória-oliveira-developer">LinkedIn</a><a href="https://github.com/VitoriaOliveiraz">GitHub</a></div>
+</footer>
+</body>
+</html>

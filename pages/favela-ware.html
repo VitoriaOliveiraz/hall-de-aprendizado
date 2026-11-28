@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favela-Ware | Vitória Oliveira</title>
+<meta name="description" content="Portfólio de stack e aprendizado de Vitória Oliveira, desenvolvedora back-end júnior.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">Vitória Oliveira</a>
+<nav aria-label="Principal"><a href="../index.html#stack">Stack</a><a href="../index.html#projetos">Projetos</a><a href="../index.html#aprendizado">Aprendizado</a><a href="../index.html#experiencia">Experiência</a><a href="../pages/como-foi-feito.html">Como foi feito</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><section><h1>Project Favela-Ware</h1>
+<p class="lead">Aplicação web de agendamento de espaços criada no programa social Favela Ware (versão inicial de 2024). Em 2026, refatorei o repositório para organizar os arquivos, separar o JavaScript por responsabilidade e aplicar boas práticas com o Supabase.</p>
+<div class="chips" style="margin-bottom:18px">
+<span class="chip"><b style="background:#D6502B">HT</b>HTML5</span>
+<span class="chip"><b style="background:#3178C6">CS</b>CSS3 + Bootstrap 5</span>
+<span class="chip"><b style="background:#B8860B">JS</b>JavaScript (ES6+)</span>
+<span class="chip"><b style="background:#3B7A57">SB</b>Supabase</span>
+</div>
+<p><a class="btn" href="https://github.com/VitoriaOliveiraz/project-favela-ware">Ver no GitHub</a></p></section>
+<section><h2>O que ele faz</h2><ul><li>Cadastro, login e área protegida com autenticação via Supabase.</li><li>Lista de espaços disponíveis (quadras, estúdio e centro profissionalizante, com acesso protegido por login) e formulário de reserva.</li><li>Fluxo completo em 9 páginas: home, login, cadastro, agendamento, reserva, confirmação, sobre a Província Pavoniana, contato e política de privacidade.</li></ul></section>
+<section><h2>Decisões técnicas na refatoração</h2><ul><li><strong>JavaScript separado por responsabilidade:</strong> módulos distintos em <code>assets/js/</code> para configuração (<code>config.js</code>), login e cadastro (<code>autenticacao.js</code>), listagem (<code>agendamento.js</code>) e envio da reserva (<code>reserva.js</code>).</li><li><strong>CSS organizado por página:</strong> paleta centralizada em <code>cores.css</code> e estilos específicos para cada tela, junto com o Bootstrap 5 para a grade responsiva.</li><li><strong>Segurança no front-end com Supabase:</strong> a <code>anon key</code> fica centralizada em <code>config.js</code> e protegida por Row Level Security (RLS), mantendo a <code>service_role</code> fora do código público.</li></ul></section>
+<section><h2>O que esse projeto representou</h2><ul><li>Foi o trabalho que apresentou meu código para o mercado e abriu a porta para a minha entrada na Mundiale.</li><li>Entregar além do escopo pedido no front-end chamou a atenção da liderança técnica, que me convidou para migrar dos fluxos de bots para o time de backend.</li><li>Refatorar o repositório em 2026 me mostrou na prática a diferença entre um código que apenas funciona e um código organizado para dar manutenção.</li></ul></section></div>
+</main>
+<footer>
+<svg class="flower" aria-hidden="true" viewBox="0 0 11 16" width="44" height="64" shape-rendering="crispEdges"><g fill="#E0A21B"><rect x="4" y="0" width="3" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="3"/><rect x="8" y="2" width="1" height="3"/><rect x="3" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="4" y="6" width="3" height="1"/></g><rect x="3" y="2" width="5" height="3" fill="#6B3F26"/><g fill="#5F6B33"><rect x="5" y="7" width="1" height="9"/><rect x="3" y="10" width="2" height="1"/><rect x="6" y="12" width="2" height="1"/></g></svg>
+<div class="wrap"><span>© 2026 Vitória Oliveira</span><a href="https://www.linkedin.com/in/vitória-oliveira-developer">LinkedIn</a><a href="https://github.com/VitoriaOliveiraz">GitHub</a></div>
+</footer>
+</body>
+</html>

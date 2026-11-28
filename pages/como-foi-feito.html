@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como foi feito | Vitória Oliveira</title>
+<meta name="description" content="Portfólio de stack e aprendizado de Vitória Oliveira, desenvolvedora back-end júnior.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">Vitória Oliveira</a>
+<nav aria-label="Principal"><a href="../index.html#stack">Stack</a><a href="../index.html#projetos">Projetos</a><a href="../index.html#aprendizado">Aprendizado</a><a href="../index.html#experiencia">Experiência</a><a href="../pages/como-foi-feito.html">Como foi feito</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><section><h1>Como este site foi feito</h1>
+<p class="lead">Este site foi construído com ajuda de IA, e eu acompanhei o processo inteiro. Defini o objetivo, o estilo (inspirado no meu perfil), a estrutura das páginas e o que fica público ou privado, e revisei cada etapa. Trabalhar com IA não é um problema para mim: é uma ferramenta, e o meu trabalho é entender, conferir e conseguir explicar o que ela entrega. Por isso cada parte está explicada abaixo.</p></section>
+<section id="recrutador"><h2>Para quem recruta</h2><ul><li>Site estático e responsivo, que funciona no celular e no computador.</li><li>Acessível: navegação por teclado, contraste de cores e links com nomes claros.</li><li>Versionado no Git, com um branch por tarefa e pull request, como em um time.</li><li>Publicado de graça, sem servidor.</li></ul></section>
+<section id="devs"><h2>Para devs</h2>
+<p class="lead">Aqui está o lado técnico: o que eu uso, o que estou aprendendo e como este site foi construído.</p>
+
+<div class="cols">
+<div>
+<h3>Stack do dia a dia</h3>
+<div class="chips">
+<span class="chip"><b style="background:#B8860B">JS</b>JavaScript</span>
+<span class="chip"><b style="background:#3178C6">TS</b>TypeScript</span>
+<span class="chip"><b style="background:#5F6B33">ND</b>Node.js + Express</span>
+<span class="chip"><b style="background:#4DB33D">MG</b>MongoDB</span>
+<span class="chip"><b style="background:#25A162">JT</b>Jest</span>
+<span class="chip"><b style="background:#3B7A57">SB</b>Supabase</span>
+<span class="chip"><b style="background:#D6502B">GT</b>Git</span>
+</div>
+</div>
+<div>
+<h3>Estudando agora</h3>
+<div class="chips">
+<span class="chip"><b style="background:#C0622F">JV</b>Java (lógica e fundamentos)</span>
+<span class="chip"><b style="background:#8A5A3B">DK</b>Docker (conceitos e prática)</span>
+</div>
+</div>
+</div>
+
+<div style="margin-top:28px">
+<h3>Pretendo aprofundar</h3>
+<div class="chips">
+<span class="chip"><b style="background:#C0622F">JV</b>Java (POO e Spring Boot)</span>
+<span class="chip"><b style="background:#336791">SQ</b>SQL</span>
+<span class="chip"><b style="background:#8A5A3B">DK</b>Docker Compose</span>
+<span class="chip"><b style="background:#25A162">TE</b>Testes avançados</span>
+</div>
+</div>
+
+<section style="margin-top:36px">
+<h3>Como este site foi construído</h3>
+<ul>
+<li><strong>HTML e CSS puros, sem framework nem build.</strong> O escopo é um portfólio simples, e eu quero dominar a base antes de colocar mais ferramentas no meio.</li>
+<li><strong>Feito com ajuda de IA,</strong> mas comigo acompanhando e aprendendo em cada etapa. Eu defini a estrutura, o estilo e as decisões. A IA ajudou a escrever o código, e eu revisei tudo para entender e saber explicar cada parte.</li>
+<li><strong>Foco em usar o que eu já estudei</strong> e estudar o que pudesse ampliar meus conhecimentos sem pular etapas.</li>
+<li><strong>Variáveis CSS no <code>:root</code>:</strong> a paleta de cores vive em um lugar só. Mudo uma variável e muda o site inteiro.</li>
+<li><strong>CSS Grid com <code>auto-fit</code> e <code>minmax</code>:</strong> os cartões se reorganizam sozinhos em telas diferentes, sem muitas media queries.</li>
+<li><strong>HTML semântico:</strong> <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>footer</code>, com foco visível e link para pular ao conteúdo.</li>
+<li><strong>Animações com CSS puro:</strong> <code>transition</code>, <code>transform</code>, <code>@keyframes</code> para dar fluidez, sem biblioteca externa.</li>
+<li><strong>IntersectionObserver</strong> (poucas linhas de JavaScript) para revelar seções conforme a pessoa scrolla.</li>
+</ul>
+</section>
+
+<section>
+<h3>Limites e próximos passos</h3>
+<ul>
+<li>Cabeçalho e rodapé estão repetidos em cada página, porque não há componentes reutilizáveis ainda.</li>
+<li>Próximo passo: JavaScript para interatividade básica (menu mobile, abrir/fechar detalhes).</li>
+<li>Depois do Bloco 7 de Java: uma API com Spring Boot para servir o conteúdo, e o site passa a consumi-la.</li>
+</ul>
+</section>
+</section>
+<section><h2>Mapa dos arquivos</h2><div class="scroll"><table><tr><th>Arquivo</th><th>O que faz</th></tr>
+<tr><td><code>index.html</code></td><td>Página inicial: apresentação, stack, projetos, trilha e experiência.</td></tr>
+<tr><td><code>pages/*.html</code></td><td>Uma página por projeto, mais esta.</td></tr>
+<tr><td><code>assets/css/style.css</code></td><td>Todo o visual: paleta, tipografia, cartões e responsividade.</td></tr>
+<tr><td><code>assets/image/avatar.jpg</code></td><td>Meu retrato em pixel art.</td></tr>
+<tr><td><code>README.md</code></td><td>Como rodar e a estrutura do projeto.</td></tr></table></div></section>
+<section><h2>Fluxo de trabalho</h2><ol><li>Um branch por tarefa, como <code>feat/home</code>.</li><li>Commits pequenos no padrão <code>tipo: resumo</code>, como <code>docs: cria README inicial</code>.</li><li>Pull request para a <code>main</code>, mesmo trabalhando sozinha.</li><li>Publicação no GitHub Pages, ativado nas configurações do repositório.</li></ol></section></div>
+</main>
+<footer>
+<svg class="flower" aria-hidden="true" viewBox="0 0 11 16" width="44" height="64" shape-rendering="crispEdges"><g fill="#E0A21B"><rect x="4" y="0" width="3" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="3"/><rect x="8" y="2" width="1" height="3"/><rect x="3" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="4" y="6" width="3" height="1"/></g><rect x="3" y="2" width="5" height="3" fill="#6B3F26"/><g fill="#5F6B33"><rect x="5" y="7" width="1" height="9"/><rect x="3" y="10" width="2" height="1"/><rect x="6" y="12" width="2" height="1"/></g></svg>
+<div class="wrap"><span>© 2026 Vitória Oliveira</span><a href="https://www.linkedin.com/in/vitória-oliveira-developer">LinkedIn</a><a href="https://github.com/VitoriaOliveiraz">GitHub</a></div>
+</footer>
+</body>
+</html>
