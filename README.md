@@ -1,16 +1,33 @@
 # Hall de Aprendizado
 
-pt-br: Meu portfólio de stack e de aprendizado: projetos, trilha de estudos e as decisões por trás de cada parte.
-en-us: My stack and learning portfolio: projects, study path and the decisions behind each part.
+Meu portfólio de stack, experiência e aprendizado: o que eu construo no dia a dia, os projetos que já publiquei e o caminho que estou trilhando em Java e back-end.
 
-## Como rodar
-Abra a pasta no VS Code e use a extensão Live Server em `index.html`.
+## Tecnologias deste site
 
-## Estrutura
-- `index.html`: página inicial
-- `pages/`: uma página por projeto e a página "Como foi feito"
-- `assets/css/style.css`: todo o visual
-- `assets/image/`: imagens
+- **HTML5 semântico** para estruturar as páginas com foco em acessibilidade
+- **CSS3 puro** com variáveis no `:root`, CSS Grid, Flexbox, `transition` e `@keyframes`
+- **JavaScript** com `IntersectionObserver` para revelar as seções ao rolar a página
 
-## Transparência
-Este site foi construído com ajuda de IA, e eu acompanhei cada etapa. A página `pages/como-foi-feito.html` explica as decisões e cada arquivo.
+## Estrutura do projeto
+
+- `index.html`: página inicial com apresentação, stack, projetos, hall de aprendizado, experiência e recomendações
+- `pages/favela-ware.html`: detalhes e refatoração do Project Favela-Ware
+- `pages/java-studies.html`: diário de estudos em Java e lógica de programação
+- `pages/estudos.html`: resumo de APIs REST com Express, TypeScript e Docker
+- `pages/como-foi-feito.html`: visão técnica das decisões do site para devs e recrutadores
+- `assets/css/style.css`: visual, paleta de cores, responsividade e animações
+- `assets/image/avatar.jpg`: retrato em pixel art
+
+## Como rodar localmente
+
+1. Abra a pasta `hall-de-aprendizado` no VS Code
+2. Clique com o botão direito em `index.html` e selecione **Open with Live Server**
+
+## Transparência e próximos passos
+
+Este portfólio foi desenvolvido com apoio de IA, com acompanhamento, definição de estrutura e revisão minha em cada etapa.
+
+Próximos passos planejados:
+- Adicionar interatividade com JavaScript para menu mobile e detalhes nos cards
+- Publicar no GitHub Pages
+- Evoluir para consumir uma API em Java com Spring Boot no futuro
