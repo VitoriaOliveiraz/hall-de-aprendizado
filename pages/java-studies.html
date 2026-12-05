@@ -1,35 +1,187 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>java-studies | Vitória Oliveira</title>
-<meta name="description" content="Portfólio de stack e aprendizado de Vitória Oliveira, desenvolvedora back-end júnior.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap">
-<link rel="stylesheet" href="../assets/css/style.css">
-</head>
-<body>
-<a class="skip" href="#main">Pular para o conteúdo</a>
-<header class="top"><div class="wrap">
-<a class="logo" href="../index.html">Vitória Oliveira</a>
-<nav aria-label="Principal"><a href="../index.html#stack">Stack</a><a href="../index.html#projetos">Projetos</a><a href="../index.html#aprendizado">Aprendizado</a><a href="../index.html#experiencia">Experiência</a><a href="../pages/como-foi-feito.html">Como foi feito</a></nav>
-</div></header>
-<main id="main">
-<div class="wrap"><section><h1>java-studies</h1>
-<p class="lead">Meu diário de estudos de Java e lógica de programação, reunindo exercícios práticos do bootcamp DIO + Itaú e do curso do Prof. Nelio Alves, junto com cadernos detalhados em português e inglês.</p>
-<div class="chips" style="margin-bottom:18px">
-<span class="chip"><b style="background:#C0622F">JV</b>Java (JDK 17+)</span>
-<span class="chip"><b style="background:#5F6B33">IJ</b>IntelliJ IDEA + SDKMAN</span>
-<span class="chip"><b style="background:#8A5A3B">BC</b>Beecrowd</span>
-</div>
-<p><a class="btn" href="https://github.com/VitoriaOliveiraz/java-studies">Ver no GitHub</a></p></section>
-<section><h2>Como o repositório está organizado</h2><ul><li><code>anotacoes/</code>: 3 cadernos de estudo combinando anotações manuscritas com explicações técnicas aprofundadas.</li><li><code>udemy/src/estrutura_sequencial/</code>: exercícios de lógica e soluções do Beecrowd (1001 a 1014).</li><li><code>dio-bootcamp-itau/src/</code>: códigos e práticas iniciais do bootcamp DIO + Itaú.</li></ul></section>
-<section><h2>O que já estudei e documentei</h2><ul><li><strong>01. IA, Prompts e Ambiente Java:</strong> diferença entre LLMs e SLMs, tokens, arquitetura Transformer, engenharia de prompts, builders (Maven vs Gradle) e gerenciamento do JDK com SDKMAN.</li><li><strong>02. Introdução à Programação e JVM:</strong> algoritmos, regras léxicas e sintáticas e a abordagem híbrida do Java (código-fonte compilado para bytecode e executado na JVM com compilador JIT).</li><li><strong>03. Estrutura Sequencial e Prática:</strong> tipos primitivos, saída formatada com <code>printf</code> e <code>Locale</code>, conversão de tipos (casting), operador resto <code>%</code>, leitura com <code>Scanner</code> e o bug clássico da quebra de linha pendente no buffer.</li></ul></section>
-<section><h2>Próximos passos na trilha</h2><ul><li>Concluir os exercícios pendentes de estrutura sequencial (1005, 1006 e 1016).</li><li>Avançar para estrutura condicional (<code>if</code>, <code>else</code> e <code>switch-case</code>) e estruturas repetitivas (<code>while</code>, <code>for</code>, <code>do-while</code>).</li><li>Seguir para vetores, matrizes, Programação Orientada a Objetos (POO) e, depois da base firme, Spring Boot.</li></ul></section></div>
-</main>
-<footer>
-<svg class="flower" aria-hidden="true" viewBox="0 0 11 16" width="44" height="64" shape-rendering="crispEdges"><g fill="#E0A21B"><rect x="4" y="0" width="3" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="3"/><rect x="8" y="2" width="1" height="3"/><rect x="3" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="4" y="6" width="3" height="1"/></g><rect x="3" y="2" width="5" height="3" fill="#6B3F26"/><g fill="#5F6B33"><rect x="5" y="7" width="1" height="9"/><rect x="3" y="10" width="2" height="1"/><rect x="6" y="12" width="2" height="1"/></g></svg>
-<div class="wrap"><span>© 2026 Vitória Oliveira</span><a href="https://www.linkedin.com/in/vitória-oliveira-developer">LinkedIn</a><a href="https://github.com/VitoriaOliveiraz">GitHub</a></div>
-</footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>java-studies | Vitória Oliveira</title>
+    <meta name="description" content="Diário de estudos em Java: cadernos sobre JVM, exercícios do Beecrowd e práticas do bootcamp DIO + Itaú." />
+    <link rel="canonical" href="https://vitoriaoliveiraz.github.io/hall-de-aprendizado/pages/java-studies.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Vitória Oliveira" />
+    <meta property="og:title" content="java-studies | Vitória Oliveira" />
+    <meta property="og:description" content="Diário de estudos em Java: cadernos sobre JVM, exercícios do Beecrowd e práticas do bootcamp DIO + Itaú." />
+    <meta property="og:url" content="https://vitoriaoliveiraz.github.io/hall-de-aprendizado/pages/java-studies.html" />
+    <meta property="og:image" content="https://vitoriaoliveiraz.github.io/hall-de-aprendizado/assets/image/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vitória Oliveira, desenvolvedora back-end júnior, em retrato de pixel art" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      ;(function (rootElement) {
+        rootElement.classList.add("js")
+        try {
+          if (localStorage.getItem("tema") === "dark") {
+            rootElement.dataset.theme = "dark"
+          }
+        } catch (storageError) {}
+      })(document.documentElement)
+    </script>
+    <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/pixelify-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="logo" href="../index.html">Vitória Oliveira</a>
+        <div class="actions">
+          <button type="button" class="theme-btn" aria-pressed="false" aria-label="Ativar tema noite">
+            <svg class="i-moon" aria-hidden="true" viewBox="0 0 9 9" width="18" height="18" shape-rendering="crispEdges" fill="currentColor">
+              <rect x="3" y="0" width="1" height="1" />
+              <rect x="4" y="0" width="1" height="1" />
+              <rect x="5" y="0" width="1" height="1" />
+              <rect x="6" y="0" width="1" height="1" />
+              <rect x="2" y="1" width="1" height="1" />
+              <rect x="3" y="1" width="1" height="1" />
+              <rect x="4" y="1" width="1" height="1" />
+              <rect x="1" y="2" width="1" height="1" />
+              <rect x="2" y="2" width="1" height="1" />
+              <rect x="3" y="2" width="1" height="1" />
+              <rect x="1" y="3" width="1" height="1" />
+              <rect x="2" y="3" width="1" height="1" />
+              <rect x="3" y="3" width="1" height="1" />
+              <rect x="1" y="4" width="1" height="1" />
+              <rect x="2" y="4" width="1" height="1" />
+              <rect x="3" y="4" width="1" height="1" />
+              <rect x="1" y="5" width="1" height="1" />
+              <rect x="2" y="5" width="1" height="1" />
+              <rect x="3" y="5" width="1" height="1" />
+              <rect x="2" y="6" width="1" height="1" />
+              <rect x="3" y="6" width="1" height="1" />
+              <rect x="4" y="6" width="1" height="1" />
+              <rect x="5" y="6" width="1" height="1" />
+              <rect x="3" y="7" width="1" height="1" />
+              <rect x="4" y="7" width="1" height="1" />
+              <rect x="5" y="7" width="1" height="1" />
+              <rect x="6" y="7" width="1" height="1" />
+              <rect x="7" y="7" width="1" height="1" />
+              <rect x="8" y="7" width="1" height="1" />
+              <rect x="4" y="8" width="1" height="1" />
+              <rect x="5" y="8" width="1" height="1" />
+              <rect x="6" y="8" width="1" height="1" />
+              <rect x="7" y="8" width="1" height="1" /></svg
+            ><svg class="i-sun" aria-hidden="true" viewBox="0 0 9 9" width="18" height="18" shape-rendering="crispEdges" fill="currentColor">
+              <rect x="4" y="0" width="1" height="1" />
+              <rect x="1" y="1" width="1" height="1" />
+              <rect x="7" y="1" width="1" height="1" />
+              <rect x="2" y="2" width="1" height="1" />
+              <rect x="3" y="2" width="1" height="1" />
+              <rect x="4" y="2" width="1" height="1" />
+              <rect x="5" y="2" width="1" height="1" />
+              <rect x="6" y="2" width="1" height="1" />
+              <rect x="2" y="3" width="1" height="1" />
+              <rect x="3" y="3" width="1" height="1" />
+              <rect x="4" y="3" width="1" height="1" />
+              <rect x="5" y="3" width="1" height="1" />
+              <rect x="6" y="3" width="1" height="1" />
+              <rect x="0" y="4" width="1" height="1" />
+              <rect x="2" y="4" width="1" height="1" />
+              <rect x="3" y="4" width="1" height="1" />
+              <rect x="4" y="4" width="1" height="1" />
+              <rect x="5" y="4" width="1" height="1" />
+              <rect x="6" y="4" width="1" height="1" />
+              <rect x="8" y="4" width="1" height="1" />
+              <rect x="2" y="5" width="1" height="1" />
+              <rect x="3" y="5" width="1" height="1" />
+              <rect x="4" y="5" width="1" height="1" />
+              <rect x="5" y="5" width="1" height="1" />
+              <rect x="6" y="5" width="1" height="1" />
+              <rect x="2" y="6" width="1" height="1" />
+              <rect x="3" y="6" width="1" height="1" />
+              <rect x="4" y="6" width="1" height="1" />
+              <rect x="5" y="6" width="1" height="1" />
+              <rect x="6" y="6" width="1" height="1" />
+              <rect x="1" y="7" width="1" height="1" />
+              <rect x="7" y="7" width="1" height="1" />
+              <rect x="4" y="8" width="1" height="1" />
+            </svg></button
+          ><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
+        </div>
+        <nav id="menu" aria-label="Principal">
+          <a href="../index.html#stack">Stack</a><a href="../index.html#projetos">Projetos</a><a href="../index.html#aprendizado">Aprendizado</a
+          ><a href="../index.html#experiencia">Experiência</a><a href="../index.html#recomendacoes">Recomendações</a
+          ><a href="../pages/como-foi-feito.html">Como foi feito</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Trilha de navegação">
+          <a href="../index.html">Início</a> / <a href="../index.html#projetos">Projetos</a> / <span aria-current="page">java-studies</span>
+        </nav>
+      </div>
+      <div class="wrap">
+        <section>
+          <h1>java-studies</h1>
+          <p class="lead">
+            Meu diário de estudos de Java e lógica de programação, reunindo exercícios práticos do bootcamp DIO + Itaú e do curso do Prof. Nelio Alves, junto
+            com cadernos detalhados em português e inglês.
+          </p>
+          <div class="chips" style="margin-bottom: 18px">
+            <span class="chip"><b style="background: #a85221">JV</b>Java (JDK 17+)</span>
+            <span class="chip"><b style="background: #5f6b33">IJ</b>IntelliJ IDEA + SDKMAN</span>
+            <span class="chip"><b style="background: #8a5a3b">BC</b>Beecrowd</span>
+          </div>
+          <p><a class="btn" href="https://github.com/VitoriaOliveiraz/java-studies">Ver no GitHub</a></p>
+        </section>
+        <section>
+          <h2>Como o repositório está organizado</h2>
+          <ul>
+            <li><code>anotacoes/</code>: 3 cadernos de estudo combinando anotações manuscritas com explicações técnicas aprofundadas.</li>
+            <li><code>udemy/src/estrutura_sequencial/</code>: exercícios de lógica e soluções do Beecrowd (1001 a 1014).</li>
+            <li><code>dio-bootcamp-itau/src/</code>: códigos e práticas iniciais do bootcamp DIO + Itaú.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>O que já estudei e documentei</h2>
+          <ul>
+            <li>
+              <strong>01. IA, Prompts e Ambiente Java:</strong> diferença entre LLMs e SLMs, tokens, arquitetura Transformer, engenharia de prompts, builders
+              (Maven vs Gradle) e gerenciamento do JDK com SDKMAN.
+            </li>
+            <li>
+              <strong>02. Introdução à Programação e JVM:</strong> algoritmos, regras léxicas e sintáticas e a abordagem híbrida do Java (código-fonte compilado
+              para bytecode e executado na JVM com compilador JIT).
+            </li>
+            <li>
+              <strong>03. Estrutura Sequencial e Prática:</strong> tipos primitivos, saída formatada com <code>printf</code> e <code>Locale</code>, conversão de
+              tipos (casting), operador resto <code>%</code>, leitura com <code>Scanner</code> e o bug clássico da quebra de linha pendente no buffer.
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>Próximos passos na trilha</h2>
+          <ul>
+            <li>Concluir os exercícios pendentes de estrutura sequencial (1005, 1006 e 1016).</li>
+            <li>
+              Avançar para estrutura condicional (<code>if</code>, <code>else</code> e <code>switch-case</code>) e estruturas repetitivas (<code>while</code>,
+              <code>for</code>, <code>do-while</code>).
+            </li>
+            <li>Seguir para vetores, matrizes, Programação Orientada a Objetos (POO) e, depois da base firme, Spring Boot.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer>
+ 
+      <div class="wrap">
+        <span>© 2026 Vitória Oliveira</span><a href="https://www.linkedin.com/in/vit%C3%B3ria-oliveira-developer" rel="noopener noreferrer">LinkedIn</a
+        ><a href="https://github.com/VitoriaOliveiraz" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+    <script src="../assets/js/site.js" defer></script>
+  </body>
 </html>

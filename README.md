@@ -16,7 +16,11 @@ Meu portfólio de stack, experiência e aprendizado: o que eu construo no dia a 
 - `pages/estudos.html`: resumo de APIs REST com Express, TypeScript e Docker
 - `pages/como-foi-feito.html`: visão técnica das decisões do site para devs e recrutadores
 - `assets/css/style.css`: visual, paleta de cores, responsividade e animações
+- `404.html`: página exibida quando o endereço não existe (usada pelo GitHub Pages)
+- `assets/js/site.js`: menu recolhível no celular e alternância entre tema claro e noite
+- `assets/fonts/`: Inter e Pixelify Sans hospedadas no próprio site (subset latino)
 - `assets/image/avatar.jpg`: retrato em pixel art
+- `assets/image/og.png`: imagem de prévia (Open Graph) para LinkedIn e WhatsApp
 
 ## Como rodar localmente
 
@@ -28,6 +32,7 @@ Meu portfólio de stack, experiência e aprendizado: o que eu construo no dia a 
 Este portfólio foi desenvolvido com apoio de IA, com acompanhamento, definição de estrutura e revisão minha em cada etapa.
 
 Próximos passos planejados:
-- Adicionar interatividade com JavaScript para menu mobile e detalhes nos cards
+
+- Adicionar detalhes nos cards e filtro de projetos por tecnologia
 - Publicar no GitHub Pages
 - Evoluir para consumir uma API em Java com Spring Boot no futuro
